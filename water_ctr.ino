@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID "TMPL6GP44hfet"
+#define BLYNK_TEMPLATE_ID ""
 #define BLYNK_TEMPLATE_NAME "New Template"
-#define BLYNK_AUTH_TOKEN "JxlQild96FjzWn2cd_LjHV2Gc95ZSOSR"
+#define BLYNK_AUTH_TOKEN ""
 
 #define ENABLE_USER_AUTH
 #define ENABLE_DATABASE
@@ -13,13 +13,13 @@
 #include <esp_arduino_version.h>
 #include <math.h>
 
-char ssid[] = "TANG 3-4 NHA 15";
-char pass[] = "tang34doanket2023";
+char ssid[] = "";
+char pass[] = "";
 
-#define FIREBASE_API_KEY "AIzaSyCAWg75VNcpIJTXmyXgHX5lDmCY7Av52fY"
+#define FIREBASE_API_KEY ""
 #define FIREBASE_DATABASE_URL "https://history-data-936c0-default-rtdb.firebaseio.com/"
 #define FIREBASE_USER_EMAIL "esp32.fuzzypid@gmail.com"
-#define FIREBASE_USER_PASSWORD "FuzzyPID_ESP32@2026"
+#define FIREBASE_USER_PASSWORD ""
 
 
 #define SENSOR_ADC_PIN 1
